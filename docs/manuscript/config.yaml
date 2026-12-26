@@ -1,0 +1,24 @@
+paper:
+  title: "Defensive Audit of Relativistic Soliton Mechanics and @cirnosad Claims"
+  version: 0.1.0
+authors:
+- name: Daniel Ari Friedman
+  orcid: 0000-0001-6232-9096
+  affiliation: Active Inference Institute
+keywords:
+- physics audit
+- citation integrity
+- relativistic soliton mechanics
+- provenance
+- defensive review
+publication:
+  repository_url: "https://github.com/docxology/audit-korobochka-public"
+  date: "2026-12-24"
+  visibility: public
+files:
+- 00_abstract.md
+- 01_introduction.md
+- 02_methods.md
+- 03_results.md
+- 04_discussion.md
+- 99_references.md
