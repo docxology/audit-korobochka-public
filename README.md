@@ -124,3 +124,9 @@ This prints the fine-structure equation roots, Eq. (254)/(255) mass ratio, `8/e^
 ## Defensive boundary
 
 This repository documents review of public artifacts for assurance and evidence quality. It is not an attack recipe, does not provide operational disinformation guidance, and makes no inference about private identity, protected traits, location, or mental state. Quotes are included only as needed to bind claims to evidence.
+
+## Documentation and verification
+
+The docxology public-repository surfaces live under [docs/](docs/README.md), including the [documentation index](docs/documentation-index.md), [repository standard](docs/repository-standard.md), [verification notes](docs/verification.md), [manuscript sources](docs/manuscript/README.md), and [API/interface notes](docs/api/README.md). The original audit reports at the repository root remain the primary evidence.
+
+Run the test suite with `python -m pytest -q` (see [docs/verification.md](docs/verification.md)); tests check that the audit documents, manuscript sources, and version metadata are present and consistent.
