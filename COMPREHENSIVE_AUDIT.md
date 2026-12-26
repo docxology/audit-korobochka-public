@@ -411,12 +411,7 @@ For the combined dashboard, the canonical first-wave and new second-wave counts 
 - [45](audits/45-wave9-source-closure-and-claim-completeness.md)
 
 **Key source captures**
-- [`sources/zenodo-18109461-draft.pdf`](sources/zenodo-18109461-draft.pdf)
-- [`sources/zenodo-18109461-layout.txt`](sources/zenodo-18109461-layout.txt)
-- [`sources/zenodo-18109461-metadata.json`](sources/zenodo-18109461-metadata.json)
-- [`sources/x-2001336739877830780-fxtwitter.json`](sources/x-2001336739877830780-fxtwitter.json)
-- [`sources/x-cirnosad-profile-fxtwitter.json`](sources/x-cirnosad-profile-fxtwitter.json)
-- [`sources/cirnosad-bsky-posts.jsonl`](sources/cirnosad-bsky-posts.jsonl)
+- Raw third-party captures (the Zenodo PDF/extracted layout text/metadata, X JSON captures, and `cirnosad-bsky-posts.jsonl`) are intentionally omitted from this public copy; see [`sources/README.md`](sources/README.md).
 - [`sources/zenodo-18129852-citation.md`](sources/zenodo-18129852-citation.md)
 - [`sources/x-root-video-note.md`](sources/x-root-video-note.md)
 - [`sources/wave9-source-notes.md`](sources/wave9-source-notes.md)
