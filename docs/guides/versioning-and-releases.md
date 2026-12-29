@@ -1,6 +1,8 @@
 # Versioning and releases — audit-korobochka-public
 
-Version 0.1.0 is declared in `pyproject.toml`, `CITATION.cff`, `docs/manuscript/config.yaml`, and `CHANGELOG.md`.
+Use calendar versions (`YYYY.MM.DD`) for development. A planned changelog entry identifies a development version. Publish release notes and a date only when the release ships. Keep earlier tags and release identifiers unchanged.
+
+The development version `2026.12.29` is declared in `pyproject.toml`, `CITATION.cff`, `docs/manuscript/config.yaml`, and `CHANGELOG.md`.
 
 ## Check consistency
 
@@ -19,3 +21,5 @@ python scripts/check_versioning.py --root .
 5. Open a pull request with validation evidence. Never move or delete tags,
    never mint DOIs without maintainer authorization, and never bypass failing
    gates.
+
+The release date `2026-12-26` belongs to `0.1.0`. Leave `date-released` out of the development citation until a new release is published.
