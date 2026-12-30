@@ -11,9 +11,9 @@
 ## 0. Method and limits
 
 - Re-read [`VALIDATED_ISSUE_REGISTER.md`](../VALIDATED_ISSUE_REGISTER.md), [`FULL_ISSUE_REGISTER.md`](../FULL_ISSUE_REGISTER.md), the first-wave audits 00–08, the second-wave detail audits 09–24, and the Wave-3 validation audits 25–30.
-- Independently re-extracted targeted passages from [`sources/zenodo-18109461-layout.txt`](../sources/zenodo-18109461-layout.txt) and checked the rendered equations/figure text where cited. I did not rely only on a prior report's summary.
+- Independently re-extracted targeted passages from `sources/zenodo-18109461-layout.txt` and checked the rendered equations/figure text where cited. I did not rely only on a prior report's summary. The public copy [omits the layout text and mirror dataset](../sources/README.md#intentionally-omitted-from-this-public-copy).
 - Re-ran arithmetic in Python: Coulomb-tail energy, critical-field scalings, Flight 77 kinetic energy, Kuznetsov dust yield, WTC gravitational energy, blast scaling, and ISO 9613-1 atmospheric absorption.
-- Parsed all 4,199 rows of [`sources/cirnosad-bsky-posts.jsonl`](../sources/cirnosad-bsky-posts.jsonl) directly for provenance counts, quotations, and image-post text; viewed five 19 Dec 2025 image posts through the public Bluesky CDN.
+- Parsed all 4,199 rows of `sources/cirnosad-bsky-posts.jsonl` directly for provenance counts, quotations, and image-post text; viewed five 19 Dec 2025 image posts through the public Bluesky CDN.
 - Checked selected primary/secondary external sources directly: Pippard 1953 abstract, Soffer–Weinstein arXiv abstract, Huntemann arXiv abstract, Crossref for Khrennikov, SEP entry title, Epoch AI price report, NIST IR 8547/OpenSSH, ASML/SemiWiki Intel 7 material, FAS/AFP B61-13 material, CNN Fordow depth, P-700 public specifications, Swarm summary, Fermilab muon g-2, and NIST/proton-radius summaries.
 - **X limitation:** the full X timeline is login-walled and was not read. External-X rows (`23-EX-01/02`) rest on audit 23's captured quotes and my external checks, not on a fresh X crawl. The mirror is a selective third-party republication (~1.3% of the profile counter), not independent corroboration.
 - Not re-opened in full: ASCE/NIST primary PDFs, ENDF MT458 table, Urich WTC mass model, OpenAI classifier evaluation, sonoluminescence PRL full texts. These are flagged `†` below.

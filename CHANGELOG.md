@@ -8,6 +8,7 @@ All notable changes to `audit-korobochka-public` are documented here. The format
 
 ### Fixed
 
+- Audits 01, 31, 32, 35 and 37 now name omitted captures as plain filenames and link to the public-copy policy.
 - Audit 31 links to the public registers, supporting reports and curated claims from its own directory.
 - The offline render check detects changes to the configuration, bibliography and section inventory.
 
