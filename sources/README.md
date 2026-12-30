@@ -10,7 +10,7 @@ This public repository contains the audit reports, crosswalks, verification scri
 - `sources/x-*.json` — raw public X/FxTwitter JSON captures.
 - `sources/cirnosad-bsky-posts.jsonl` — the 4,199-row permissioned Bluesky mirror dataset.
 
-Links to those paths in the audit reports refer to the private evidence set used during the audit; they are not files in this public copy. Curated source notes included here are:
+The audit reports retain these filenames to identify the evidence used at the time of review. These files belong to the private evidence set. This public copy includes the following curated notes.
 
 - [`cirnosad-claims.md`](cirnosad-claims.md) — public claim register C-01–C-22.
 - [`wave9-source-notes.md`](wave9-source-notes.md) — Wave-9 provenance URLs and SHA-256 hashes.

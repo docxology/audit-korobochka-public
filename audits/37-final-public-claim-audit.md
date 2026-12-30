@@ -38,12 +38,12 @@
 
 **URL conventions:** X statuses cited by ID are `https://x.com/cirnosad/status/<id>`; Bluesky mirror posts are `https://bsky.app/profile/cirnosad.bsky.social/post/<rkey>`; the paper is `https://doi.org/10.5281/zenodo.18109461` (concept `10.5281/zenodo.18109460`).
 
-**Primary and captured evidence**
+**Primary and captured evidence** See [which captures the public copy omits](../sources/README.md#intentionally-omitted-from-this-public-copy).
 
 - [sources/cirnosad-claims.md](../sources/cirnosad-claims.md) (current register; mtime 19:25) and its C-01–C-22 table.
-- [sources/cirnosad-bsky-posts.jsonl](../sources/cirnosad-bsky-posts.jsonl): 4,199 rows; re-parsed independently (DIDs, timestamps, `[UTC …]` footers, `[OUTDATED]` markers).
-- [sources/x-2001336739877830780-fxtwitter.json](../sources/x-2001336739877830780-fxtwitter.json), [sources/x-cirnosad-profile-fxtwitter.json](../sources/x-cirnosad-profile-fxtwitter.json).
-- [sources/zenodo-18109461-layout.txt](../sources/zenodo-18109461-layout.txt) and the PDF hashes recorded in audit 30; this audit re-reads the layout text and recomputes arithmetic but does not re-download or re-hash the PDF.
+- `sources/cirnosad-bsky-posts.jsonl`: 4,199 rows; re-parsed independently (DIDs, timestamps, `[UTC …]` footers, `[OUTDATED]` markers).
+- `sources/x-2001336739877830780-fxtwitter.json`, `sources/x-cirnosad-profile-fxtwitter.json`.
+- `sources/zenodo-18109461-layout.txt` and the PDF hashes recorded in audit 30; this audit re-reads the layout text and recomputes arithmetic but does not re-download or re-hash the PDF.
 - Live FxTwitter public API statuses fetched 2026-12-24/25 UTC: `2001336739877830780` (root), `2001231538495861127` (pre-commitment), `2001235361352327336` (morning thread start), `2001235567531766130` (`Extremely close`), `2001238052916879571` (image reply quoted by root), `2001897790176460855` (19 Dec 0.03% root), `2006394514479730765` (31 Dec announcement). These are selected statuses only, not a timeline crawl.
 - Prior reports cross-read: [audits/05-cirnosad-technical-claims.md](./05-cirnosad-technical-claims.md), [audits/06-red-team-cogsec.md](./06-red-team-cogsec.md), [audits/20-mirror-inventory-timeline.md](./20-mirror-inventory-timeline.md), [audits/23-external-x-claims.md](./23-external-x-claims.md), [audits/28-redteam-mirror-validation.md](./28-redteam-mirror-validation.md), [audits/29-redteam-aics-external-validation.md](./29-redteam-aics-external-validation.md), [audits/30-redteam-provenance-validation.md](./30-redteam-provenance-validation.md), and [VALIDATED_ISSUE_REGISTER.md](../VALIDATED_ISSUE_REGISTER.md).
 

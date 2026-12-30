@@ -2,7 +2,7 @@
 
 **Artifact:** Korobochka, *Relativistic Soliton Mechanics* (Zenodo 18109461; 31 Dec 2025 draft).
 **Scope assigned:** Sections 6–9, pp. 20–36, equations (6)–(67). The assignment also names equations up to (82); (68)–(82) are in §10.1–10.2, pp. 37–40, and were only spot-checked here (see F-21 and Coverage Gaps).
-**Evidence:** [`zenodo-18109461-draft.pdf`](../sources/zenodo-18109461-draft.pdf), [`zenodo-18109461-layout.txt`](../sources/zenodo-18109461-layout.txt), [`cirnosad-claims.md`](../sources/cirnosad-claims.md).
+**Evidence:** `sources/zenodo-18109461-draft.pdf`, `sources/zenodo-18109461-layout.txt`, [`cirnosad-claims.md`](../sources/cirnosad-claims.md). The public copy [omits the PDF and extracted text](../sources/README.md#intentionally-omitted-from-this-public-copy).
 **Labels:** `[OBSERVED]` directly quoted/seen; `[DERIVED]` own algebra/logic; `[INFERENCE]` judgment; `[UNVERIFIED]` not independently established.
 
 ---

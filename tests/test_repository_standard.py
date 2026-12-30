@@ -11,6 +11,7 @@ import json
 import re
 import tomllib
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -102,6 +103,37 @@ def test_audit_31_public_links_resolve_from_report_directory() -> None:
     assert {target.name for target in targets} == public
     for target in targets:
         assert (report.parent / target).is_file(), target
+
+
+def test_audit_links_resolve_in_the_public_copy() -> None:
+    """Check report-relative paths without accessing any private captures."""
+    for report in sorted((ROOT / "audits").glob("*.md")):
+        text = report.read_text(encoding="utf-8")
+        for href in re.findall(r"\]\(([^)]+)\)", text):
+            link = urlsplit(href)
+            if link.scheme or link.netloc or not link.path:
+                continue
+            path = unquote(link.path)
+            # A local evidence checkout must not mask broken public references.
+            if "sources" in Path(path).parts:
+                filename = Path(path).name
+                assert not re.fullmatch(
+                    r"zenodo-18109461-(draft\.pdf|layout\.txt|metadata\.json)"
+                    r"|cirnosad-bsky-posts\.jsonl|x-.*\.json",
+                    filename,
+                ), (report.name, href)
+            target = (report.parent / path).resolve()
+            assert target.is_relative_to(ROOT) and target.is_file(), (report.name, href)
+
+
+def test_omitted_captures_point_to_the_public_copy_note() -> None:
+    guide = "../sources/README.md#intentionally-omitted-from-this-public-copy"
+    heading = "## Intentionally omitted from this public copy"
+    assert heading in _read("sources/README.md").splitlines()
+    for number in ("01", "31", "32", "35", "37"):
+        (report,) = (ROOT / "audits").glob(f"{number}-*.md")
+        text = report.read_text(encoding="utf-8")
+        assert f"]({guide})" in text, report.name
 
 
 def test_docs_layout_and_guides() -> None:

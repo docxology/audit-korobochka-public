@@ -24,7 +24,8 @@ python -m pytest --noconftest tests/test_repository_standard.py -q
 | Repository-standard tests | `python -m pytest --noconftest tests/test_repository_standard.py -q` — required files, docs layout, README surfaces, manuscript contract, version alignment, and CI workflow presence |
 | External compliance audit | `python scripts/check_compliance.py --root <repo>` from `docxology/template_docxology_public` — all required checks of the docxology public-repository standard |
 
-`python -m pytest -q` checks the public links in audit 31, standard docs,
+`python -m pytest -q` checks local file links across the audit reports and the
+public-copy guidance in audits 01, 31, 32, 35 and 37. It also checks standard docs,
 manuscript sections and version metadata. It also exercises input drift on
 temporary copies of the manuscript.
 
