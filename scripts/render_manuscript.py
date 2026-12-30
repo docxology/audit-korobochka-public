@@ -287,13 +287,28 @@ def check(root: Path, output_dir: Path | None = None) -> list[dict[str, object]]
         return checks
     manifest: dict[str, Any] = raw_manifest
     base = root / MANUSCRIPT_DIR
+    if any(item["status"] == "fail" for item in checks):
+        return checks
+    for key, filename in (("config", "config.yaml"), ("bibliography", "references.bib")):
+        matches = manifest.get(key) == _sha256(base / filename)
+        checks.append(
+            _check(
+                f"manuscript.render.{key}",
+                matches,
+                f"{filename} matches manifest" if matches else f"stale or missing digest for {filename}",
+            )
+        )
+
+    # The config digest binds section order. The JSON source map is key-sorted.
+    config = yaml.safe_load((base / "config.yaml").read_text(encoding="utf-8"))
+    expected = {name: _sha256(base / name) for name in config["files"]}
     raw_sources = manifest.get("sources")
     sources: dict[str, str] = raw_sources if isinstance(raw_sources, dict) else {}
-    stale = [
+    stale = sorted(
         name
-        for name, digest in sources.items()
-        if not (base / name).is_file() or _sha256(base / name) != digest
-    ]
+        for name in expected.keys() | sources.keys()
+        if name not in expected or sources.get(name) != expected[name]
+    )
     checks.append(
         _check(
             "manuscript.render.sources",

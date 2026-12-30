@@ -6,6 +6,11 @@ All notable changes to `audit-korobochka-public` are documented here. The format
 
 ## [Unreleased]
 
+### Fixed
+
+- Audit 31 links to the public registers, supporting reports and curated claims from its own directory.
+- The offline render check detects changes to the configuration, bibliography and section inventory.
+
 ## [2026.12.29] (planned)
 
 ### Changed

@@ -19,12 +19,14 @@ python -m pytest --noconftest tests/test_repository_standard.py -q
 | Repository tests | `python -m pytest -q` |
 | Versioning | `python scripts/check_versioning.py --root .` — version matches `pyproject.toml`, `CITATION.cff`, `CHANGELOG.md`, manuscript `paper.version`, and package/workspace manifests where present |
 | Manuscript sources | `python scripts/render_manuscript.py --root . --validate-only` — listed sections exist, are non-empty, and contain no unresolved `{{token}}`/`<<TOKEN>>` placeholders |
-| Rendered manuscript check (optional offline render) | `python scripts/render_manuscript.py --root . --formats md,html` then `python scripts/render_manuscript.py --root . --check` — outputs match `output/manuscript/render_manifest.json` digests |
+| Rendered manuscript check (optional offline render) | `python scripts/render_manuscript.py --root . --formats md,html` then `python scripts/render_manuscript.py --root . --check` — configuration, bibliography, section list, source files and outputs match `output/manuscript/render_manifest.json` |
 | API docs | `docs/api/README.md` and `docs/api/index.md` describe the interfaces and link real sources |
 | Repository-standard tests | `python -m pytest --noconftest tests/test_repository_standard.py -q` — required files, docs layout, README surfaces, manuscript contract, version alignment, and CI workflow presence |
 | External compliance audit | `python scripts/check_compliance.py --root <repo>` from `docxology/template_docxology_public` — all required checks of the docxology public-repository standard |
 
-`python -m pytest -q` runs `tests/test_repository_standard.py`, which checks the audit reports, standard docs, manuscript sections, and version metadata on disk.
+`python -m pytest -q` checks the public links in audit 31, standard docs,
+manuscript sections and version metadata. It also exercises input drift on
+temporary copies of the manuscript.
 
 CI runs the commands above in `.github/workflows/`.
 
