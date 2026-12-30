@@ -84,6 +84,26 @@ def test_required_files_exist() -> None:
     assert not missing, f"missing required standard files: {missing}"
 
 
+def test_audit_31_public_links_resolve_from_report_directory() -> None:
+    report = ROOT / "audits/31-final-critical-validation.md"
+    public = {
+        "VALIDATED_ISSUE_REGISTER.md",
+        "FULL_ISSUE_REGISTER.md",
+        "COMPREHENSIVE_AUDIT.md",
+        "cirnosad-claims.md",
+        "25-redteam-math-validation.md",
+        "26-redteam-foundations-validation.md",
+        "27-redteam-experimental-citation-validation.md",
+        "28-redteam-mirror-validation.md",
+        "30-redteam-provenance-validation.md",
+    }
+    links = re.findall(r"\]\(([^)]+)\)", report.read_text(encoding="utf-8"))
+    targets = [Path(link) for link in links if Path(link).name in public]
+    assert {target.name for target in targets} == public
+    for target in targets:
+        assert (report.parent / target).is_file(), target
+
+
 def test_docs_layout_and_guides() -> None:
     for rel in (
         "docs",

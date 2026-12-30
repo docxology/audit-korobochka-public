@@ -17,4 +17,6 @@ python scripts/render_manuscript.py --root . --check
   `output/manuscript/manuscript.html`, and a deterministic
   `output/manuscript/render_manifest.json` with SHA-256 digests. The output
   directory is regenerable and normally ignored by git.
-- `--check` fails when sources or rendered outputs differ from the manifest.
+- `--check` compares the full configuration (including section order),
+  bibliography, configured section names and digests, and rendered output
+  digests with the manifest. Render again after changing an input.
